@@ -110,7 +110,7 @@ Predicciones de la **Premier League** con probabilidades calibradas, evaluadas e
 <a href="https://github.com/zumaetaadriel2/banqueunt-mcp"><img src="assets/banqueunt-mcp.png" alt="BanqueUNT MCP en una conversación con Claude" width="100%"></a>
 
 ### 🔌 BanqueUNT MCP
-Servidor **MCP** que conecta un banco de más de **1400 preguntas** de medicina con Claude, Cursor y VS Code: genera simulacros, los corrige y muestra qué temas reforzar.
+Servidor **MCP** que conecta un banco de más de **1400 preguntas** de Medicina II con Claude, Cursor y VS Code: genera simulacros, los corrige y muestra qué temas reforzar.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
@@ -168,7 +168,7 @@ PWA para la **asistencia a misa** en catequesis: el alumno envía su foto y el g
 | Proyecto | Descripción | Mi aporte |
 |---|---|---|
 | 🗳️ [**TrueTally**](https://github.com/andres31416YT/TrueTally) | Votación electrónica con blockchain | Seguridad de la infraestructura en AWS: cifrado con KMS y revisión con Checkov |
-| 📶 [**VETA**](https://github.com/Gabobh25dev/VETA) | 🥉 **3.er puesto en la Cajathon 2026** de Caja Trujillo: captación de clientes mediante wifi gratuito ([demo](https://caja.eddux.dev/)) | Requerimientos, modelo de ROI y parte del código |
+| 📶 [**VETA**](https://github.com/Gabobh25dev/VETA) | 🥉 **3.er puesto en la Cajathon 2026** de Caja Trujillo: captación de clientes mediante wifi gratuito ([demo: prototipo del concurso](https://caja.eddux.dev/)) | Requerimientos, modelo de ROI y parte del código |
 
 > ⚖️ **En camino:** asistente de IA para análisis y consultas legales.
 
