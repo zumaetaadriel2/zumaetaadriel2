@@ -5,11 +5,12 @@
 
 <p align="center">
   <a href="https://github.com/zumaetaadriel2">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Construyo+PWAs+con+Inteligencia+Artificial;Automatizo+lo+aburrido;Ingenier%C3%ADa+de+Sistemas+%C2%B7+8vo+ciclo;Desde+Trujillo%2C+Per%C3%BA;Abierto+a+pr%C3%A1cticas+y+freelance" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Construyo+PWAs+con+Inteligencia+Artificial;Automatizo+lo+aburrido;Modelos+predictivos+con+Python;Desde+Trujillo%2C+Per%C3%BA;Abierto+a+pr%C3%A1cticas+y+freelance" alt="Typing SVG">
   </a>
 </p>
 
 <p align="center">
+  <a href="https://adriel.is-a.dev/"><img src="https://img.shields.io/badge/Portafolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/adriel-augusto-zumaeta-calder%C3%B3n/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:zumaetaadriel2@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.instagram.com/az0711/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
@@ -17,12 +18,10 @@
   <a href="https://wa.me/51943892890"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <!-- CV: sube tu PDF a assets/CV-Adriel-Zumaeta.pdf y descomenta -->
   <!-- <a href="assets/CV-Adriel-Zumaeta.pdf"><img src="https://img.shields.io/badge/Descargar%20CV-1F6FEB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a> -->
-  <!-- Portafolio: cuando lo publiques, reemplaza la URL y descomenta -->
-  <!-- <a href="https://TU-PORTAFOLIO.com"><img src="https://img.shields.io/badge/Portafolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a> -->
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ingenier%C3%ADa%20de%20Sistemas-8vo%20ciclo-1F6FEB?style=flat-square" alt="Estudiante">
+  <img src="https://img.shields.io/badge/Ingenier%C3%ADa%20de%20Sistemas-8.%C2%BA%20ciclo%20concluido-1F6FEB?style=flat-square" alt="Estudiante">
   <img src="https://img.shields.io/badge/Disponible-trabajo%20%7C%20pr%C3%A1cticas%20%7C%20freelance-00B4D8?style=flat-square" alt="Disponible">
   <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Trujillo%2C%20Per%C3%BA-0A1931?style=flat-square" alt="Ubicación">
 </p>
@@ -35,13 +34,12 @@
 <tr>
 <td width="60%" valign="top">
 
-Soy estudiante de **Ingeniería de Sistemas (8.º ciclo)** en Trujillo, Perú. Construyo **aplicaciones web y PWA** que resuelven problemas reales en **educación y gestión**, integrando **inteligencia artificial** y **automatización** donde aportan valor.
+Soy estudiante de **Ingeniería de Sistemas** (8.º ciclo concluido) en Trujillo, Perú. Desarrollo **aplicaciones web**, **herramientas con IA** y **modelos predictivos** que resuelven problemas reales en **educación, salud y gestión**, desde la idea hasta el despliegue.
 
 - 🎯 Busco **trabajo, prácticas y proyectos freelance**
-- 🔭 Trabajando en: mi **portafolio web** y el **asistente de IA legal**
-- 🌱 Aprendiendo: **Agentes de IA**, **AWS** y despliegue en **VPS**
+- 🔭 Trabajando en: **Sports Predictor** y un **asistente de IA legal**
+- 🌱 Aprendiendo: **agentes de IA**, **MCP** y despliegue en **VPS**
 - 🗣️ Español nativo · Inglés intermedio
-- ⚡ Dato curioso: si hay pelota de por medio, me apunto ⚽🏀🏐
 
 </td>
 <td width="40%" align="center">
@@ -63,7 +61,7 @@ Soy estudiante de **Ingeniería de Sistemas (8.º ciclo)** en Trujillo, Perú. C
 <a href="https://cescdac.com"><img src="assets/cescdac.png" alt="CescDac" width="100%"></a>
 
 ### 🎓 CescDac
-Plataforma para una asociación de estudiantes de la UNT: **inscripción a cursos**, **consulta de notas** y **registro de pagos** subiendo la captura del comprobante.
+Plataforma de una asociación de estudiantes de la UNT para **inscribirse a cursos**, **consultar notas** y **registrar pagos** con la captura del comprobante.
 
 ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -77,7 +75,7 @@ Plataforma para una asociación de estudiantes de la UNT: **inscripción a curso
 <a href="https://registrodocente2026.netlify.app/"><img src="assets/registrodocente.gif" alt="RegistroDocente2026" width="100%"></a>
 
 ### 📚 RegistroDocente2026
-PWA para docentes: **notas y asistencias**, **gráficos** de niveles de logro (AD, A, B, C) y **asistente de IA** para sesiones e informes según el **Currículo Nacional**.
+PWA que reúne el trabajo diario del docente: **notas**, **asistencias**, **gráficos** de niveles de logro y un **asistente de IA** que prepara sesiones e informes según el **Currículo Nacional**.
 
 ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -92,10 +90,41 @@ PWA para docentes: **notas y asistencias**, **gráficos** de niveles de logro (A
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://zumaetaadriel2.github.io/sports-predictor-az/"><img src="assets/sports-predictor.png" alt="Predicciones de Sports Predictor" width="100%"></a>
+
+### ⚽ Sports Predictor
+Predicciones de la **Premier League** con probabilidades calibradas, evaluadas en **3040 partidos** y comparadas con las cuotas del mercado. La web se actualiza sola todos los días.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1F6FEB?style=flat-square&logo=scikitlearn&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zumaetaadriel2.github.io/sports-predictor-az/)
+[![Repo](https://img.shields.io/badge/Ver%20c%C3%B3digo-0A1931?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zumaetaadriel2/sports-predictor-az)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/zumaetaadriel2/banqueunt-mcp"><img src="assets/banqueunt-mcp.png" alt="BanqueUNT MCP en una conversación con Claude" width="100%"></a>
+
+### 🔌 BanqueUNT MCP
+Servidor **MCP** que conecta un banco de más de **1400 preguntas** de medicina con Claude, Cursor y VS Code: genera simulacros, los corrige y muestra qué temas reforzar.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+
+[![Repo](https://img.shields.io/badge/Ver%20c%C3%B3digo-0A1931?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zumaetaadriel2/banqueunt-mcp)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://banqueunt.zumaetaadriel2.workers.dev/"><img src="assets/banqueunt.png" alt="Demo de BanqueUNT" width="100%"></a>
 
 ### 🩺 BanqueUNT
-PWA con banco de preguntas de medicina para practicar el **Residentado Médico**.
+PWA para practicar el examen de **Residentado Médico** con un banco de preguntas de medicina.
 
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -110,7 +139,7 @@ PWA con banco de preguntas de medicina para practicar el **Residentado Médico**
 <a href="https://asistencia-misa-pastoral-mariana.vercel.app/"><img src="assets/pastoral.gif" alt="Demo de Asistencia Pastoral Mariana" width="100%"></a>
 
 ### ⛪ Asistencia · Pastoral Mariana
-App para registrar la **asistencia a misa** de los alumnos de catequesis: interacción tipo **swipe** para aceptar fotos y **mapa** con la ubicación de iglesias.
+PWA para la **asistencia a misa** en catequesis: el alumno envía su foto y el guía la valida **deslizando**. Las fotos se guardan en **almacenamiento privado**.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -125,7 +154,21 @@ App para registrar la **asistencia a misa** de los alumnos de catequesis: intera
 </tr>
 </table>
 
-> ⚖️ **Próximamente:** Asistente de IA legal — agentes de IA para análisis y asistencia legal.
+### 📂 Más proyectos
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| 🧠 [**Patrones IA**](https://github.com/zumaetaadriel2/patrones-ia) | Convierte exámenes médicos anteriores en una guía de patrones de estudio | Python · HTML |
+| ☁️ [**AWS Image Processor**](https://github.com/zumaetaadriel2/aws-image-processor-adriel) | Procesamiento de imágenes *serverless* y orientado a eventos | Terraform · Lambda · S3 · SQS |
+
+### 🤝 Colaboraciones
+
+| Proyecto | Descripción | Mi aporte |
+|---|---|---|
+| 🗳️ [**TrueTally**](https://github.com/andres31416YT/TrueTally) | Votación electrónica con blockchain | Seguridad de la infraestructura en AWS: cifrado con KMS y revisión con Checkov |
+| 📶 [**VETA**](https://github.com/Gabobh25dev/VETA) | Propuesta para la Cajathon 2026 de Caja Trujillo | Modelo financiero, informe de ROI y documentación |
+
+> ⚖️ **En camino:** asistente de IA para análisis y consultas legales.
 
 ---
 
@@ -133,13 +176,13 @@ App para registrar la **asistencia a misa** de los alumnos de catequesis: intera
 
 <p align="center">
   <b>Lo que uso</b><br><br>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,supabase,firebase,git,github,vscode,netlify,vercel,cloudflare&perline=8" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,python,supabase,firebase,aws,terraform,cloudflare,vercel,netlify,git,github&perline=9" alt="Stack">
 </p>
 
 <p align="center">
   <b>Lo que estoy aprendiendo</b><br><br>
-  <img src="https://skillicons.dev/icons?i=aws,linux&perline=2" alt="Aprendiendo"><br>
-  🤖 Agentes de IA y <i>skills</i> · ☁️ Cloud con AWS · 🖥️ Despliegue en VPS
+  <img src="https://skillicons.dev/icons?i=linux" alt="Aprendiendo"><br>
+  🤖 Agentes de IA y MCP · 🖥️ Despliegue en VPS
 </p>
 
 ---
@@ -161,30 +204,19 @@ App para registrar la **asistencia a misa** de los alumnos de catequesis: intera
 
 ---
 
-## 🎮 Zona divertida
+## 🐍 Mis contribuciones
 
 <p align="center">
-  <b>🏆 Trofeos</b><br><br>
-  <img src="https://github-trophies.vercel.app/?username=zumaetaadriel2&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trofeos">
-</p>
-
-<p align="center">
-  <b>🐍 Mi serpiente comiéndose mis contribuciones</b><br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zumaetaadriel2/zumaetaadriel2/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zumaetaadriel2/zumaetaadriel2/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/zumaetaadriel2/zumaetaadriel2/output/github-snake-dark.svg" alt="Snake">
+    <img src="https://raw.githubusercontent.com/zumaetaadriel2/zumaetaadriel2/output/github-snake-dark.svg" alt="Animación de mis contribuciones">
   </picture>
 </p>
 
 <p align="center">
-  <b>💬 Frase del momento</b><br><br>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Frase de programación">
-</p>
-
-<p align="center">
   <b>⚽ Fuera del código</b><br><br>
-  Me gustan <b>todos los deportes</b>, pero el corazón es <b>culé</b> 💙❤️<br><br>
+  Sigo y practico <b>todo tipo de deportes</b>, y soy hincha del <b>Barça</b> 💙❤️<br><br>
   <img src="https://img.shields.io/badge/FC%20Barcelona-Visca%20Bar%C3%A7a-A50044?style=for-the-badge&labelColor=004D98" alt="FC Barcelona">
   <img src="https://img.shields.io/badge/Deportes-%E2%9A%BD%20%F0%9F%8F%80%20%F0%9F%8F%90%20%F0%9F%8E%BE-1F6FEB?style=for-the-badge" alt="Deportes">
 </p>
