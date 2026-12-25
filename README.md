@@ -1,11 +1,11 @@
 <!-- ====================== HEADER ====================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1931,50:1F6FEB,100:00B4D8&height=220&section=header&text=Adriel%20Zumaeta&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20%C2%B7%20Automatizaciones%20%C2%B7%20IA&descAlignY=58&descSize=20" alt="Banner" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1931,50:1F6FEB,100:00B4D8&height=220&section=header&text=Adriel%20Zumaeta&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20con%20enfoque%20en%20Back%20End%20%C2%B7%20IA%20%C2%B7%20Automatizaci%C3%B3n&descAlignY=58&descSize=20" alt="Banner" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/zumaetaadriel2">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Construyo+PWAs+con+Inteligencia+Artificial;Automatizo+lo+aburrido;Modelos+predictivos+con+Python;Desde+Trujillo%2C+Per%C3%BA;Abierto+a+pr%C3%A1cticas+y+freelance" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Full+Stack+con+enfoque+en+Back+End;Construyo+PWAs+con+Inteligencia+Artificial;Automatizo+lo+aburrido;Modelos+predictivos+con+Python;Desde+Trujillo%2C+Per%C3%BA;Abierto+a+pr%C3%A1cticas+y+freelance" alt="Typing SVG">
   </a>
 </p>
 
@@ -61,28 +61,31 @@ Soy estudiante de **Ingeniería de Sistemas** (8.º ciclo concluido) en Trujillo
 <a href="https://cescdac.com"><img src="assets/cescdac.png" alt="CescDac" width="100%"></a>
 
 ### 🎓 CescDac
-Plataforma de una asociación de estudiantes de la UNT para **inscribirse a cursos**, **consultar notas** y **registrar pagos** con la captura del comprobante.
+Plataforma de una asociación de estudiantes de la UNT con **más de 500 usuarios**. Permite **inscribirse a cursos**, **consultar notas** y **registrar pagos** con la captura del comprobante.
 
-![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 [![Web](https://img.shields.io/badge/Ver%20web-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cescdac.com)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://banqueunt.zumaetaadriel2.workers.dev/"><img src="assets/banqueunt.png" alt="Demo de BanqueUNT" width="100%"></a>
+<a href="https://banqueunt.com/"><img src="assets/banqueunt.png" alt="Demo de BanqueUNT" width="100%"></a>
 
 ### 🩺 BanqueUNT
-PWA para practicar el examen de **Residentado Médico** con un banco de preguntas de medicina.
+Simulador de exámenes de medicina con **más de 6400 preguntas**, explicaciones generadas con IA y modo sin conexión. Ya suma **más de 10 000 preguntas respondidas**.
 
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Repo privado](https://img.shields.io/badge/Repo-privado-555?style=flat-square&logo=github&logoColor=white)
 
-[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://banqueunt.zumaetaadriel2.workers.dev/)
+[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://banqueunt.com/)
 
 </td>
 </tr>
@@ -165,7 +168,7 @@ PWA para la **asistencia a misa** en catequesis: el alumno envía su foto y el g
 | Proyecto | Descripción | Mi aporte |
 |---|---|---|
 | 🗳️ [**TrueTally**](https://github.com/andres31416YT/TrueTally) | Votación electrónica con blockchain | Seguridad de la infraestructura en AWS: cifrado con KMS y revisión con Checkov |
-| 📶 [**VETA**](https://github.com/Gabobh25dev/VETA) | Propuesta para la Cajathon 2026 de Caja Trujillo | Modelo financiero, informe de ROI y documentación |
+| 📶 [**VETA**](https://github.com/Gabobh25dev/VETA) | 🥉 **3.er puesto en la Cajathon 2026** de Caja Trujillo: captación de clientes mediante wifi gratuito ([demo](https://caja.eddux.dev/)) | Requerimientos, modelo de ROI y parte del código |
 
 > ⚖️ **En camino:** asistente de IA para análisis y consultas legales.
 
@@ -175,7 +178,7 @@ PWA para la **asistencia a misa** en catequesis: el alumno envía su foto y el g
 
 <p align="center">
   <b>Lo que uso</b><br><br>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,python,supabase,firebase,aws,terraform,cloudflare,vercel,netlify,git,github&perline=9" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,python,postgres,prisma,supabase,firebase,aws,terraform,cloudflare,vercel,netlify,git,github&perline=10" alt="Stack">
 </p>
 
 <p align="center">
