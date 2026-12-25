@@ -11,13 +11,13 @@
 
 <p align="center">
   <a href="https://adriel.is-a.dev/"><img src="https://img.shields.io/badge/Portafolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a>
+  <a href="assets/CV-Adriel-Zumaeta-ES.pdf"><img src="https://img.shields.io/badge/CV-Espa%C3%B1ol-1F6FEB?style=for-the-badge" alt="CV en español"></a>
+  <a href="assets/CV-Adriel-Zumaeta-EN.pdf"><img src="https://img.shields.io/badge/CV-English-1F6FEB?style=for-the-badge" alt="CV en inglés"></a>
   <a href="https://www.linkedin.com/in/adriel-augusto-zumaeta-calder%C3%B3n/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:zumaetaadriel2@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.instagram.com/az0711/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://discord.com/users/1283646823113953283"><img src="https://img.shields.io/badge/Discord-azc__05-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://wa.me/51943892890"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <!-- CV: sube tu PDF a assets/CV-Adriel-Zumaeta.pdf y descomenta -->
-  <!-- <a href="assets/CV-Adriel-Zumaeta.pdf"><img src="https://img.shields.io/badge/Descargar%20CV-1F6FEB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a> -->
 </p>
 
 <p align="center">
