@@ -77,7 +77,7 @@ Plataforma de una asociación de estudiantes de la UNT con **más de 500 usuario
 <a href="https://banqueunt.com/"><img src="assets/banqueunt.png" alt="Demo de BanqueUNT" width="100%"></a>
 
 ### 🩺 BanqueUNT
-Simulador de exámenes de medicina con **más de 6400 preguntas**, explicaciones generadas con IA y modo sin conexión. Ya suma **más de 10 000 preguntas respondidas**.
+Simulador de exámenes de medicina con **más de 6500 preguntas**, explicaciones generadas con IA y modo sin conexión. Ya suma **más de 10 000 preguntas respondidas**.
 
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -110,7 +110,7 @@ Predicciones de la **Premier League** con probabilidades calibradas, evaluadas e
 <a href="https://github.com/zumaetaadriel2/banqueunt-mcp"><img src="assets/banqueunt-mcp.png" alt="BanqueUNT MCP en una conversación con Claude" width="100%"></a>
 
 ### 🔌 BanqueUNT MCP
-Servidor **MCP** que conecta un banco de más de **1400 preguntas** de Medicina II con Claude, Cursor y VS Code: genera simulacros, los corrige y muestra qué temas reforzar.
+Servidor **MCP** que conecta **más de 6500 preguntas** médicas de **ocho cursos** con asistentes de IA como Claude.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
