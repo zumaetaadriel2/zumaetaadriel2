@@ -72,18 +72,17 @@ Plataforma de una asociación de estudiantes de la UNT para **inscribirse a curs
 </td>
 <td width="50%" valign="top">
 
-<a href="https://registrodocente2026.netlify.app/"><img src="assets/registrodocente.gif" alt="RegistroDocente2026" width="100%"></a>
+<a href="https://banqueunt.zumaetaadriel2.workers.dev/"><img src="assets/banqueunt.png" alt="Demo de BanqueUNT" width="100%"></a>
 
-### 📚 RegistroDocente2026
-PWA que reúne el trabajo diario del docente: **notas**, **asistencias**, **gráficos** de niveles de logro y un **asistente de IA** que prepara sesiones e informes según el **Currículo Nacional**.
+### 🩺 BanqueUNT
+PWA para practicar el examen de **Residentado Médico** con un banco de preguntas de medicina.
 
-![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![IA](https://img.shields.io/badge/IA-1F6FEB?style=flat-square&logo=openai&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Repo privado](https://img.shields.io/badge/Repo-privado-555?style=flat-square&logo=github&logoColor=white)
 
-[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://registrodocente2026.netlify.app/)
+[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://banqueunt.zumaetaadriel2.workers.dev/)
 
 </td>
 </tr>
@@ -121,17 +120,18 @@ Servidor **MCP** que conecta un banco de más de **1400 preguntas** de medicina 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://banqueunt.zumaetaadriel2.workers.dev/"><img src="assets/banqueunt.png" alt="Demo de BanqueUNT" width="100%"></a>
+<a href="https://registrodocente2026.netlify.app/"><img src="assets/registrodocente.png" alt="Portada de Registro Docente" width="100%"></a>
 
-### 🩺 BanqueUNT
-PWA para practicar el examen de **Residentado Médico** con un banco de preguntas de medicina.
+### 📚 Registro Docente
+PWA para docentes de primaria y secundaria: **notas**, **asistencia**, **libretas en PDF** y listas en Excel. La **IA** prepara borradores de sesiones de aprendizaje, sin recibir datos de los alumnos.
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Repo privado](https://img.shields.io/badge/Repo-privado-555?style=flat-square&logo=github&logoColor=white)
+![IA](https://img.shields.io/badge/IA-1F6FEB?style=flat-square&logo=openai&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
-[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://banqueunt.zumaetaadriel2.workers.dev/)
+[![Demo](https://img.shields.io/badge/Ver%20demo-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://registrodocente2026.netlify.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -159,7 +159,6 @@ PWA para la **asistencia a misa** en catequesis: el alumno envía su foto y el g
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | 🧠 [**Patrones IA**](https://github.com/zumaetaadriel2/patrones-ia) | Convierte exámenes médicos anteriores en una guía de patrones de estudio | Python · HTML |
-| ☁️ [**AWS Image Processor**](https://github.com/zumaetaadriel2/aws-image-processor-adriel) | Procesamiento de imágenes *serverless* y orientado a eventos | Terraform · Lambda · S3 · SQS |
 
 ### 🤝 Colaboraciones
 
@@ -190,7 +189,6 @@ PWA para la **asistencia a misa** en catequesis: el alumno envía su foto y el g
 ## 📊 Estadísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zumaetaadriel2&show_icons=true&theme=tokyonight&hide_border=true&title_color=1F6FEB&icon_color=00B4D8" alt="Stats" height="170">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zumaetaadriel2&layout=compact&theme=tokyonight&hide_border=true&title_color=1F6FEB" alt="Lenguajes" height="170">
 </p>
 
